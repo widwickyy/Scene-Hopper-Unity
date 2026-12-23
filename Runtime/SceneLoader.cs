@@ -92,7 +92,9 @@ namespace SceneSwitcher
                 return;
             }
             
-            if (index < 0 || index >= SceneManager.sceneCountInBuildSettings)
+            // The editor adds an entry without a path when Play Mode starts through playModeStartScene
+            if (index < 0 || index >= SceneManager.sceneCountInBuildSettings ||
+                string.IsNullOrEmpty(SceneUtility.GetScenePathByBuildIndex(index)))
             {
                 Debug.LogWarning($"[Scene Switcher] No scene {(offset > 0 ? "after" : "before")} '{active.name}' in Build Settings");
                 return;
