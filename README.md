@@ -17,6 +17,7 @@ A powerful editor tool for quick scene switching in Unity. Stop digging through 
 - **Scene View Overlay** (Unity 2021.2+): Dropdown directly in the Scene View toolbar
 - **Context Menu**: Right-click for additional options like "Open Additive", "Add to Build Settings", "Ping in Project"
 - **Safe Scene Switching**: Prompts to save unsaved changes before switching
+- **Runtime Scene Loading**: Load scenes from game scripts with `SceneLoader` and generated `SceneNames` constants
 
 ## Installation
 
@@ -75,9 +76,33 @@ In Unity 2021.2 and later, you'll see a "Scene Switcher" overlay in the Scene Vi
 2. Enable "Scene Switcher"
 3. Click the dropdown to switch scenes directly from Scene View
 
-## API Usage
+## Loading Scenes from Game Scripts
 
-You can also use the Scene Switcher programmatically:
+```csharp
+using SceneSwitcher;
+
+SceneLoader.Load(SceneNames.MainMenu);
+SceneLoader.LoadAsync(SceneNames.Level_1, onProgress: p => bar.value = p, onComplete: () => Debug.Log("Ready"));
+SceneLoader.LoadAdditive(SceneNames.HUD);
+SceneLoader.Unload(SceneNames.HUD);
+SceneLoader.Reload();
+SceneLoader.LoadNext();      // Build Settings order
+SceneLoader.LoadPrevious();
+```
+
+`onComplete` runs after the new scene activates. Objects from the old scene are destroyed by then, unless they use `DontDestroyOnLoad`.
+
+### SceneNames
+
+`Assets/SceneSwitcher/SceneNames.cs` is generated automatically from the enabled scenes in Build Settings, and updated when you add, remove, move or rename a scene. Commit it to version control: it also stores the old names of renamed scenes.
+
+- **Names**: characters that C# does not allow become `_`, so `Level 1` is `SceneNames.Level_1`. Scenes with the same name get their folder as a prefix, such as `World1_Main` and `World2_Main`.
+- **Renaming**: rename the scene inside Unity. The old constant stays as an `[Obsolete]` alias, so your code still works and the compiler shows a warning with the new name. Delete the alias line once nothing uses it.
+- **Assembly definitions**: if your scripts use their own asmdef, add a reference to `com.widwickyy.sceneswitcher.runtime`, and move `SceneNames.cs` into that asmdef's folder. It keeps updating there.
+
+## Editor API
+
+You can also use the Scene Switcher from editor scripts:
 
 ```csharp
 using SceneSwitcher.Editor;
@@ -108,8 +133,8 @@ Create a settings asset for team-shared configuration:
 
 ## Compatibility
 
-- **Unity Version**: 2020.3 LTS and later
-- **Platforms**: All platforms (Editor only - no runtime impact)
+- **Unity Version**: 2022.3 LTS and later
+- **Platforms**: All platforms. Only `SceneLoader` and `SceneNames` are included in builds
 - **Render Pipelines**: Works with Built-in, URP, and HDRP
 
 ## Troubleshooting

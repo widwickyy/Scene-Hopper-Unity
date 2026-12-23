@@ -1,8 +1,8 @@
 {
   "name": "com.widwickyy.sceneswitcher",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "displayName": "Scene Switcher",
-  "description": "A powerful editor tool for quick scene switching in Unity. Features include dropdown selection, favorites, recent scenes, keyboard shortcuts, and Scene View toolbar integration.",
+  "description": "A powerful editor tool for quick scene switching in Unity. Features include dropdown selection, favorites, recent scenes, keyboard shortcuts, Scene View toolbar integration, and a runtime SceneLoader with generated scene names.",
   "unity": "2022.3",
   "documentationUrl": "https://github.com/widwickyy/UnityPackage-Scene-Switcher/blob/main/README.md",
   "changelogUrl": "https://github.com/widwickyy/UnityPackage-Scene-Switcher/blob/main/CHANGELOG.md",

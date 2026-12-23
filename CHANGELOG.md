@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-23
+
+### Added
+- `SceneLoader` static class for loading scenes from game scripts: `Load`, `LoadAsync`, `LoadAdditive`, `Unload`, `Reload`, `LoadNext`, `LoadPrevious`
+- `SceneNames` static class, generated automatically at `Assets/SceneSwitcher/SceneNames.cs` from the enabled scenes in Build Settings
+- Renamed scenes keep their old constant as an `[Obsolete]` alias, so existing code still compiles
+
+### Fixed
+- README listed Unity 2020.3 as the minimum version. The package requires 2022.3
+
 ## [1.0.0] - 2025-01-12
 
 ### Added
