@@ -32,11 +32,12 @@ Assembly baru `com.widwickyy.sceneswitcher.runtime`, namespace `SceneSwitcher`, 
 
 ## SceneNames (kode hasil generate)
 
-- Menu `Tools > Scene Switcher > Generate Scene Names` membuat `Assets/SceneSwitcher/SceneNames.cs`.
-- Tidak ada file yang dibuat sebelum menu itu dijalankan. Setelah file ada, pembaruan berjalan otomatis.
+- `Assets/SceneSwitcher/SceneNames.cs` dibuat otomatis setelah package terpasang, tanpa menu atau langkah manual.
+- Kalau Build Settings belum berisi scene aktif, file dibuat saat scene pertama ditambahkan.
+- Kalau file dihapus, package membuatnya lagi. Alias lama tidak ikut kembali.
 - File boleh dipindah, misalnya ke folder dengan asmdef sendiri. Generator memperbarui file di lokasi barunya.
 - Isinya satu `const string` berisi path untuk setiap scene yang aktif di Build Settings. GUID scene dicatat di file yang sama, sehingga ikut version control.
-- Pemicu: Build Settings berubah, atau scene diganti nama atau dipindah di Unity. File hanya ditulis kalau isinya berubah.
+- Pemicu: editor dibuka atau script selesai dikompilasi, Build Settings berubah, atau scene diganti nama atau dipindah di Unity. File hanya ditulis kalau isinya berubah.
 
 ### Aturan nama
 
