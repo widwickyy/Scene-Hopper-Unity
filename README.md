@@ -1,6 +1,6 @@
-# Scene Switcher for Unity
+# Scene Management for Unity
 
-A powerful editor tool for quick scene switching in Unity. Stop digging through your project folder to find scenes - just use the dropdown!
+Switch scenes quickly in the Unity Editor with the Scene Switcher window, and load them from your game scripts with `SceneLoader`.
 
 ## Features
 ![demo](https://github.com/user-attachments/assets/7e761ccc-ff0b-4981-876a-0ffbd6d8a444)
@@ -24,7 +24,7 @@ A powerful editor tool for quick scene switching in Unity. Stop digging through 
 Via Unity Package Manager:
 1. Open Package Manager (Window > Package Manager)
 2. Click + → Add package from git URL...
-3. Enter: https://github.com/widwickyy/UnityPackage-Scene-Switcher.git
+3. Enter: https://github.com/widwickyy/Scene-Management-for-Unity.git
 
 ## Usage
 
@@ -156,6 +156,8 @@ Create a settings asset for team-shared configuration:
 ## License
 
 MIT License - Feel free to use in personal and commercial projects.
+
+This package is not sponsored by or affiliated with Unity Technologies or its affiliates. Unity is a trademark or registered trademark of Unity Technologies or its affiliates in the U.S. and elsewhere.
 
 ## Contributing
 
