@@ -24,14 +24,14 @@ Switch scenes quickly in the Unity Editor with the Scene Switcher window, and lo
 Via Unity Package Manager:
 1. Open Package Manager (Window > Package Manager)
 2. Click + → Add package from git URL...
-3. Enter: https://github.com/widwickyy/Scene-Hopper-for-Unity.git
+3. Enter: https://github.com/widwickyy/Scene-Hopper-Unity.git
 
 ### Upgrading from 1.x
 
 The package ID changed in 2.0.0, so the **Update** button cannot upgrade a 1.x install. Close Unity, open `Packages/manifest.json`, and replace the `com.widwickyy.sceneswitcher` line under `dependencies` with:
 
 ```json
-"com.widwickyy.scenehopper": "https://github.com/widwickyy/Scene-Hopper-for-Unity.git",
+"com.widwickyy.scenehopper": "https://github.com/widwickyy/Scene-Hopper-Unity.git",
 ```
 
 Do not keep both lines: the two packages contain the same assemblies. Your scripts, `SceneNames.cs` and assembly definition references need no changes.

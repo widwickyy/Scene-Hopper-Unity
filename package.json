@@ -4,9 +4,9 @@
   "displayName": "Scene Hopper",
   "description": "Switch scenes quickly in the Unity Editor and load them from game scripts. Features include dropdown selection, favorites, recent scenes, keyboard shortcuts, Scene View toolbar integration, and a runtime SceneLoader with generated scene names.",
   "unity": "2022.3",
-  "documentationUrl": "https://github.com/widwickyy/Scene-Hopper-for-Unity/blob/main/README.md",
-  "changelogUrl": "https://github.com/widwickyy/Scene-Hopper-for-Unity/blob/main/CHANGELOG.md",
-  "licensesUrl": "https://github.com/widwickyy/Scene-Hopper-for-Unity/blob/main/LICENSE",
+  "documentationUrl": "https://github.com/widwickyy/Scene-Hopper-Unity/blob/main/README.md",
+  "changelogUrl": "https://github.com/widwickyy/Scene-Hopper-Unity/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/widwickyy/Scene-Hopper-Unity/blob/main/LICENSE",
   "keywords": [
     "scene",
     "editor",
