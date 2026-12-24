@@ -9,7 +9,7 @@ namespace SceneSwitcher.Editor
 {
     internal static class SceneSwitcherIconUtility
     {
-        public const string PackageIconPath = "Packages/com.widwickyy.sceneswitcher/Editor/Icon/icon.png";
+        public const string PackageIconPath = "Packages/com.widwickyy.scenehopper/Editor/Icon/icon.png";
 
         private const string IconGuid = "9f6d45fe65cd14843aa9c7e3ff678fb7";
         private const string AssetIconPath = "Assets/Editor/Icon/icon.png";
